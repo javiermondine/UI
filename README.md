@@ -1,44 +1,12 @@
-# Dynamic User Interface Interactions
+# Dynamic User Interface Components
 
-Proyecto de práctica de **The Odin Project** - Lección "Dynamic User Interface Interactions"
+Interactive UI components with vanilla JavaScript.
 
-## Contenido
+## Components
 
-Este proyecto implementa dos componentes interactivos con JavaScript vanilla:
+- Dropdown Menu - Toggle behavior with keyboard support
+- Image Carousel - Auto-rotating carousel with navigation
 
-### 1. Dropdown Menu
-- Menú desplegable que muestra/oculta opciones al hacer clic
-- Código reutilizable para múltiples dropdowns en la misma página
-- Cierre automático al hacer clic fuera del menú
-- Soporte para tecla Escape
+## Technologies
 
-### 2. Image Carousel
-- Carrusel de imágenes con navegación
-- Botones de anterior/siguiente
-- Avance automático cada 5 segundos
-- Pausa al pasar el mouse
-- Indicadores clicables para navegación directa
-
-## Tecnologías
-
-- HTML5
-- CSS3 (Flexbox, Grid, Animations)
-- JavaScript Vanilla (ES6+)
-
-## Estructura
-
-```
-dynamic-ui/
-├── index.html      # Estructura HTML
-├── styles.css      # Estilos
-├── dropdown.js     # Lógica del dropdown
-├── carousel.js     # Lógica del carrusel
-└── README.md       # Este archivo
-```
-
-## Características
-
-- **Código modular**: Cada componente en su propio archivo
-- **Reutilizable**: Los componentes funcionan con múltiples instancias
-- **Responsive**: Adaptable a diferentes tamaños de pantalla
-- **Accesible**: Soporte para teclado y buenas prácticas
+HTML5, CSS3, JavaScript (ES6+)
